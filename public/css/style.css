@@ -1,0 +1,131 @@
+/* @import url("reset.css");
+@import url("typography.css"); */
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    flex: 1;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;   
+  width: 100%;
+  z-index: 10;
+  background-color: white; /* ya tumhara navbar color */
+}
+
+.fa-compass {
+    color: #fe424d;
+    font-size: 2rem;
+}
+
+.nav-link {
+    color: #abdbe3 
+}
+/* Footer */
+.f-info-links a {
+    text-decoration: none;
+    color: #abdbe3;
+}
+.f-info-links a:hover {
+    text-decoration: underline;
+}
+
+.f-info-links,
+.f-info-socials {
+    width: 100%;
+    display: flex;
+    align-items:  center;
+    justify-content: center;
+    margin-top: 0%;
+}
+
+
+.f-info-socials i {
+    margin-right: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.f-info {
+    text-align: center;
+    height:8rem;
+    background-color:  #3eb4c9;
+    display: flex;
+    flex-wrap: wrap;       
+    align-items: space-evenly;
+    justify-content: center;
+
+}
+
+/* Cards */
+.listing-card {
+    border: none !important;
+    margin: 1rem;
+}
+.card-img-top {
+    border-radius: 1rem !important;
+    width: 100% ;
+    object-fit: cover !important;
+}
+
+/* Your base card styles */
+.card {
+  border: none ;
+  margin: 1rem;
+}
+
+/* .card-body {
+  padding: 0;
+} */
+
+/* More specific selector overrides Bootstrap defaults */
+.card .card-img-top.show-image {
+  width: 100%;           /* Override Bootstrap's width:100% */
+  max-width: 500px;      /* Optional size limit */
+  height: 40vh;          /* Set a responsive height — use vw/vh */
+  object-fit: cover;     /* Crop while preserving aspect ratio */
+  display: block;
+  margin: 0 ;
+}
+
+
+/* New page */ 
+
+.add-btn {
+    background-color: #fe424d !important;
+    border: none !important;
+    max-width: 0%;
+}
+
+/* Edit page */
+.edit-btn {
+    background-color: #fe424d !important;
+    border: none !important;
+    width: 80px;
+    margin-right: -20;
+}
+.btns {
+    display: flex;
+    margin-bottom: 40px;
+    width: -0.25;
+    border: none;
+}
+
+.footer {
+    background-color: #abdbe3;
+
+}
+.custom-hr {
+    margin-top: -20px;  
+    margin-bottom: 10px;
+}
+
+/* .btn-dark {
+    margin-left: 14px;
+} */
